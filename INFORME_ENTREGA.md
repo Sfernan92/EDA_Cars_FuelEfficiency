@@ -98,6 +98,14 @@ El análisis métrico de los consumos en millas por galón (mpg) revela los sigu
 
 [Incluye o referencia los gráficos del notebook y escribe una lectura de cada uno.]
 
+Se han construido tres gráficos univariantes representativos acordes a la escala de medida de cada variable:
+
+1. **Diagrama de barras para `class` (Nominal):** Muestra gráficamente la hegemonía de los segmentos `suv` (26,5%) y `compact` (20,1%) en la estructura del catálogo de la EPA, evidenciando la diversidad de la muestra.
+
+2. **Histograma para `hwy` (Razón):** Ilustra una distribución unimodal con una marcada concentración entre las 18 y 27 mpg en carretera, confirmando la convergencia de la media (23,4 mpg) y la mediana (24,0 mpg).
+
+3. **Diagrama de caja (Boxplot) para `cty` (Razón):** Delimita el 50% central del consumo urbano entre las 14 y 19 mpg ($IQR = 5$), visibilizando de manera clara las observaciones atípicas (outliers) situadas en el extremo superior de eficiencia (modelos diésel/compactos por encima de 26 mpg).
+
 ## 7. Hallazgos principales
 
 **Hallazgo 1:** [completar]  
