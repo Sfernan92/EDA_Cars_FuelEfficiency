@@ -69,13 +69,28 @@ Se ha auditado la estructura del archivo `datos/datos.csv`, que contiene
 
 ## 5. EDA univariante
 
+
 ### Cualitativas
 
 [Comenta distribuciones y categorías si las hay.]
 
+El análisis de frecuencias sobre las variables cualitativas nominales refleja la siguiente estructura dentro del catálogo de 234 modelos:
+
+- **Segmento de vehículo (`class`):** Concentración principal en `suv` (62 modelos, 26,50%), `compact` (47 modelos, 20,09%) y `midsize` (41 modelos, 17,52%). Las menos frecuentes son `minivan` (11 modelos, 4,70%) y `2seater` (5 modelos, 2,14%).
+- **Tipo de tracción (`drv`):** Predominio de la tracción delantera `f` (106 modelos, 45,30%) y la tracción integral 4x4 `4` (103 modelos, 44,02%), con una presencia minoritaria de tracción trasera `r` (25 modelos, 10,68%).
+
+*Interpretación de negocio:* Estos porcentajes describen la variedad de la muestra ensayada en el catálogo y no representan cuotas de ventas del mercado.
+
 ### Cuantitativas
 
 [Interpreta centro, variabilidad y valores extremos, con unidades.]
+
+El análisis de tendencia central sobre las variables numéricas de rendimiento en millas por galón (mpg) muestra los siguientes valores representativos:
+
+- **Consumo urbano (`cty`):** Presenta una **media de 16,86 mpg** y una **mediana de 17,00 mpg**. La distribución de consumo en ciudad es altamente simétrica alrededor de las 17 mpg.
+- **Consumo en carretera (`hwy`):** Presenta una **media de 23,44 mpg** y una **mediana de 24,00 mpg**. El rendimiento representativo se sitúa en torno a las 24 mpg, con un ligero sesgo causado por vehículos de gran cilindrada.
+
+*Nota:* En la Etapa 06 añadiremos a este apartado los valores de dispersión (desviación típica e IQR) y los modelos con consumos extremos.
 
 ## 6. Gráficos
 
