@@ -112,11 +112,31 @@ Se han construido tres gráficos univariantes representativos acordes a la escal
 **Hallazgo 2:** [completar]  
 **Hallazgo 3:** [opcional]
 
+
+
+1. **Hallazgo 1: Predominio estructural de SUVs y tracción delantera/4x4:** El catálogo ensayado por la EPA concentra más del 46% de sus modelos entre las categorías `suv` (26,5%) y `compact` (20,1%), situando el 89,3% de las opciones entre tracción delantera (45,3%) y 4x4 (44,0%).
+
+2. **Hallazgo 2: Estabilidad en ciudad vs. variabilidad en carretera:** El rendimiento urbano muestra una gran simetría central alrededor de **17,0 mpg** ($IQR = 5,0$ mpg). El consumo en carretera alcanza un valor representativo de **24,0 mpg**, pero con mayor dispersión ($IQR = 9,0$ mpg) debido a diferencias entre cilindradas.
+
+3. **Hallazgo 3: Outliers de alta eficiencia ligados a motorización diésel:** Los valores máximos de eficiencia energética (33-35 mpg en ciudad y 41-44 mpg en carretera) no corresponden a errores de medición, sino a modelos específicos con motorización diésel (`fl = 'd'`).
+
 ## 8. Recomendación y límites
 
-**Recomendación prudente:** [completar]  
-**Limitaciones y datos que faltan:** [completar]
+**Recomendación prudente:** Se aconseja a la empresa de movilidad evaluar la eficiencia de su catálogo mediante rangos segmentados por tipo de vehículo y entorno (urbano vs. carretera), evitando comunicar promedios globales únicos que puedan inducir a error. Asimismo, se sugiere considerar la incorporación de tecnologías de alta eficiencia (como diésel o híbridos) en segmentos compactos.
+
+**Limitaciones y datos que faltan:** - **Naturaleza del dato:** La unidad de observación es la variante de modelo en catálogo (234 registros de los años 1999 y 2008), no un registro de vehículos matriculados o vendidos.
+- **Sin inferencia de mercado:** Los porcentajes por categoría no reflejan cuota de mercado ni ventas reales.
+- **Sin hábitos de conducción:** Las cifras mpg provienen de ciclos de prueba EPA y no miden variaciones por estilo de conducción o carga.
+
 
 ## 9. Control de versiones
 
 [Resume brevemente qué avances has registrado y qué cambiarías en la siguiente iteración.]
+
+- `commit 1`: `docs: completar etapa 01 (unidad de observacion) y etapa 02 (calidad de datos)`
+- `commit 2`: `docs: completar etapa 03 de clasificacion de escalas NOIR`
+- `commit 3`: `docs: completar etapa 04 de analisis de frecuencias de categorias`
+- `commit 4`: `docs: completar etapa 05 de tendencia central de consumos`
+- `commit 5`: `docs: completar etapa 06 de dispersion y deteccion de outliers`
+- `commit 6`: `docs: completar etapa 07 de graficos univariantes (barras, histograma y boxplot)`
+- `commit 7`: `docs: completar etapa 08 de conclusiones de negocio y entrega final del proyecto`
