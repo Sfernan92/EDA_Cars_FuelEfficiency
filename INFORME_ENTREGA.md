@@ -52,9 +52,20 @@ Se ha auditado la estructura del archivo `datos/datos.csv`, que contiene
 
 ## 4. Clasificación NOIR
 
+
 | Variable | Escala NOIR | Justificación | Resumen apropiado |
-|---|---|---|---|
-| [nombre] | [clasificación] | [razón] | [tipo de resumen] |
+| :--- | :--- | :--- | :--- |
+| **`manufacturer`** | Nominal | Etiqueta de la marca; carece de orden implícito. | Moda y Frecuencias (%) |
+| **`model`** | Nominal | Nombre comercial del modelo. | Moda y Frecuencias (%) |
+| **`displ`** | Razón | Cilindrada en litros; cero absoluto físico real. | Media, Mediana, Desv. Típica, IQR |
+| **`year`** | Intervalo | Año de catálogo (1999/2008); diferencia medible sin cero absoluto. | Frecuencia por edición / Conteo |
+| **`cyl`** | Razón | Conteo físico de cilindros; permite proporciones directas. | Mediana, Moda, Rango |
+| **`trans`** | Nominal | Tipo y modo de transmisión (automático/manual). | Moda y Frecuencias (%) |
+| **`drv`** | Nominal | Código de tracción (`f`, `r`, `4`); `'4'` es etiqueta, no número. | Moda y Frecuencias (%) |
+| **`cty`** | Razón | Consumo urbano en mpg; cero absoluto y proporciones válidas. | Media, Mediana, Desv. Típica, IQR |
+| **`hwy`** | Razón | Consumo en carretera en mpg; cero absoluto y proporciones válidas. | Media, Mediana, Desv. Típica, IQR |
+| **`fl`** | Nominal | Categoría de combustible (`p`, `r`, `e`, `d`, `c`). | Moda y Frecuencias (%) |
+| **`class`** | Nominal | Tipo de vehículo (`compact`, `suv`, etc.); no representa un ranking. | Moda y Frecuencias (%) |
 
 ## 5. EDA univariante
 
