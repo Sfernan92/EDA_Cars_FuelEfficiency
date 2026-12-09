@@ -99,9 +99,9 @@ Las conclusiones deberán interpretarse dentro de ese alcance.
 
 ## 📌 Estado
 
-<kbd>🟢 En desarrollo y actualización continua</kbd>
+<kbd>🟢 Proyecto Completado</kbd>
 
-🚧 **Trabajo en progreso:** iré completando ambos archivos a medida que avance. Una vez terminado el proyecto, podrás consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Puede haber otras formas válidas de resolver el reto.
+✅ **Archivos finalizados:** ambos archivos están disponibles para que puedas consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Recuerda que puede haber otras formas válidas de resolver el reto.
 
 ---
 
